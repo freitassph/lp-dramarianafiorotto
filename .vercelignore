@@ -1,0 +1,11 @@
+# Arquivos locais fora do upload de fontes para a Vercel.
+node_modules/
+.env
+.env.*
+.DS_Store
+*.log
+test-results/
+playwright-report/
+/.local/
+/docs/security/2026-10-23-auditoria-dependencias.md
+/tmpbuild/

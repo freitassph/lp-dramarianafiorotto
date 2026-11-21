@@ -170,3 +170,16 @@ lerna-debug.log*
 # Optional: Keep empty directories
 # ============================================
 !.gitkeep
+
+# Recibo privado da auditoria local de dependências.
+/docs/security/2026-10-23-auditoria-dependencias.md
+.env.*
+!.env.example
+!.env.*.example
+/tmpbuild/
+/test-results/
+/playwright-report/
+
+# Saída de build e credenciais locais.
+/dist/
+service-account*.json
