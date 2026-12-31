@@ -93,6 +93,9 @@ function buildJS() {
   }
 
   fs.mkdirSync(path.join(PUBLIC, 'js'), { recursive: true });
+  const id = process.env.VERCEL_ENV === 'preview' ? '' : (process.env.GA_MEASUREMENT_ID || '');
+  if (id && !/^G-[A-Z0-9]{6,15}$/.test(id)) throw new Error('Confira o identificador de medição da propriedade.');
+  js = js.replace('__GA4_AUTORIZADO__', id);
   fs.writeFileSync(path.join(PUBLIC, 'js/app-premium.js'), js);
   console.log(`✅ JS built: ${(js.length / 1024).toFixed(1)}KB`);
 }
