@@ -13,7 +13,7 @@
     "audit": "npx lighthouse http://localhost:3000 --output=html --output-path=./lighthouse-report.html"
   },
   "devDependencies": {
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "engines": {
     "node": "24.x"
